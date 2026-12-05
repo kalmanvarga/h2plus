@@ -1,0 +1,37 @@
+H2+ fixed-axis simulation (BO + validation + dynamics)
+mode = bomd
+OpenMP max threads = 4
+soften nuclear repulsion = F
+grid: 49 x 49 x 73  half-box    6.000    6.000    9.000  soft-core  0.40000
+grid spacing dx dy dz =   0.25000  0.25000  0.25000
+R_eq (this grid) =   2.94269409   BO harmonic omega =      0.000 cm^-1
+BOMD steps 12001  dt= 5.000E-01  CG tol= 2.000E-12  CG cap 400  extrapolate 1
+start: R0=  2.96269409  F= -7.2496E-04  CG its 129  resid  1.664E-12
+step 500  t=   250.000  R=  2.94276  mean CG its     3.66  (   0.028 s/step)
+step 1000  t=   500.000  R=  2.92392  mean CG its     3.48  (   0.024 s/step)
+step 1500  t=   750.000  R=  2.94531  mean CG its     3.51  (   0.024 s/step)
+step 2000  t=  1000.000  R=  2.96253  mean CG its     3.52  (   0.023 s/step)
+step 2500  t=  1250.000  R=  2.94022  mean CG its     3.44  (   0.023 s/step)
+step 3000  t=  1500.000  R=  2.92426  mean CG its     3.43  (   0.022 s/step)
+step 3500  t=  1750.000  R=  2.94782  mean CG its     3.42  (   0.022 s/step)
+step 4000  t=  2000.000  R=  2.96203  mean CG its     3.44  (   0.022 s/step)
+step 4500  t=  2250.000  R=  2.93773  mean CG its     3.43  (   0.022 s/step)
+step 5000  t=  2500.000  R=  2.92493  mean CG its     3.46  (   0.022 s/step)
+step 5500  t=  2750.000  R=  2.95025  mean CG its     3.44  (   0.022 s/step)
+step 6000  t=  3000.000  R=  2.96122  mean CG its     3.48  (   0.022 s/step)
+step 6500  t=  3250.000  R=  2.93533  mean CG its     3.43  (   0.022 s/step)
+step 7000  t=  3500.000  R=  2.92592  mean CG its     3.45  (   0.022 s/step)
+step 7500  t=  3750.000  R=  2.95256  mean CG its     3.42  (   0.022 s/step)
+step 8000  t=  4000.000  R=  2.96010  mean CG its     3.43  (   0.022 s/step)
+step 8500  t=  4250.000  R=  2.93307  mean CG its     3.41  (   0.022 s/step)
+step 9000  t=  4500.000  R=  2.92722  mean CG its     3.42  (   0.022 s/step)
+step 9500  t=  4750.000  R=  2.95471  mean CG its     3.40  (   0.022 s/step)
+step 10000  t=  5000.000  R=  2.95869  mean CG its     3.41  (   0.022 s/step)
+step 10500  t=  5250.000  R=  2.93099  mean CG its     3.41  (   0.022 s/step)
+step 11000  t=  5500.000  R=  2.92879  mean CG its     3.42  (   0.022 s/step)
+step 11500  t=  5750.000  R=  2.95666  mean CG its     3.40  (   0.022 s/step)
+step 12000  t=  6000.000  R=  2.95701  mean CG its     3.42  (   0.022 s/step)
+BOMD done: 12001 steps, t_end=  6000.000  R_end=  2.95701  v_end= -8.7684E-05
+CG iterations: mean     3.42  max 17  max squared residual  2.000E-12  unconverged steps 0
+field-free energy drift max|E_tot-E_tot(0)| =   1.0510E-09
+wall time      262.9 s

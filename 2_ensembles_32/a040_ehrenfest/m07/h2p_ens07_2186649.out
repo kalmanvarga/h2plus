@@ -1,0 +1,33 @@
+host ac066  Sun Oct  4 15:10:22 CDT 2026  mode=ehrenfest-laser
+H2+ fixed-axis simulation (BO + validation + dynamics)
+mode = ehrenfest-laser
+OpenMP max threads = 16
+soften nuclear repulsion = F
+grid: 81 x 81 x 81  half-box   10.000   10.000   10.000  soft-core  0.40000
+grid spacing dx dy dz =   0.25000  0.25000  0.25000
+R_eq (this grid) =     2.944450   BO harmonic omega =      0.000 cm^-1
+start: R0=   2.43677  E0= -4.3796E-01
+steps 30000  dt= 5.000E-02  ckpt every 2000  krylov 8
+laser: E0=  0.0500 omega= 0.05700 cycles=  6.00  (sin^2 envelope)
+checkpoint step 2000  t=   100.000  R=  2.56920  norm= 1.0000  (   0.104 s/step)
+checkpoint step 4000  t=   200.000  R=  2.91263  norm= 1.0000  (   0.106 s/step)
+checkpoint step 6000  t=   300.000  R=  3.28966  norm= 0.9999  (   0.104 s/step)
+checkpoint step 8000  t=   400.000  R=  3.65669  norm= 0.9984  (   0.104 s/step)
+checkpoint step 10000  t=   500.000  R=  4.09006  norm= 0.9869  (   0.105 s/step)
+checkpoint step 12000  t=   600.000  R=  4.63329  norm= 0.9625  (   0.105 s/step)
+checkpoint step 14000  t=   700.000  R=  5.25963  norm= 0.9551  (   0.105 s/step)
+checkpoint step 16000  t=   800.000  R=  5.79940  norm= 0.9514  (   0.103 s/step)
+checkpoint step 18000  t=   900.000  R=  6.26537  norm= 0.9456  (   0.103 s/step)
+checkpoint step 20000  t=  1000.000  R=  6.66987  norm= 0.9366  (   0.103 s/step)
+checkpoint step 22000  t=  1100.000  R=  7.02518  norm= 0.9231  (   0.103 s/step)
+checkpoint step 24000  t=  1200.000  R=  7.34269  norm= 0.9045  (   0.103 s/step)
+checkpoint step 26000  t=  1300.000  R=  7.63313  norm= 0.8799  (   0.103 s/step)
+checkpoint step 28000  t=  1400.000  R=  7.90669  norm= 0.8486  (   0.103 s/step)
+checkpoint step 30000  t=  1500.000  R=  8.17336  norm= 0.8096  (   0.103 s/step)
+exit 0  Sun Oct  4 16:02:21 CDT 2026
+steps merged: 30000   t = 0.000 .. 1499.950 a.u.   missing steps: 0
+R: min 2.435745  max 8.173230  mean 5.355676
+norm: final 0.809632  min 0.809632
+energy drift (field-free total energy): max|drift| 1.260e-01 a.u.
+laser: peak |E| = 0.05000  ionization (1-norm) = 0.1904
+final R = 8.1732  final v = 2.665e-03  ->  dissociating (v>0 and R growing)

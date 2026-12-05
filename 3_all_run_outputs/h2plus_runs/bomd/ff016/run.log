@@ -1,0 +1,25 @@
+H2+ fixed-axis simulation (BO + validation + dynamics)
+mode = bomd
+OpenMP max threads = 12
+soften nuclear repulsion = F
+grid: 101 x 101 x 121  half-box    5.000    5.000    6.000  soft-core  0.16000
+grid spacing dx dy dz =   0.10000  0.10000  0.10000
+R_eq (this grid) =   2.30307836   BO harmonic omega =      0.000 cm^-1
+BOMD steps 6001  dt= 5.000E-01  CG tol= 5.000E-11  CG cap 400  extrapolate 1
+start: R0=  2.32307836  F= -1.3904E-03  CG its 285  resid  4.880E-11
+step 500  t=   250.000  R=  2.29186  mean CG its     6.92  (   0.342 s/step)
+step 1000  t=   500.000  R=  2.29822  mean CG its     7.51  (   0.351 s/step)
+step 1500  t=   750.000  R=  2.32182  mean CG its     7.54  (   0.347 s/step)
+step 2000  t=  1000.000  R=  2.28703  mean CG its     7.45  (   0.340 s/step)
+step 2500  t=  1250.000  R=  2.30525  mean CG its     7.42  (   0.326 s/step)
+step 3000  t=  1500.000  R=  2.31821  mean CG its     7.43  (   0.306 s/step)
+step 3500  t=  1750.000  R=  2.28436  mean CG its     7.42  (   0.284 s/step)
+step 4000  t=  2000.000  R=  2.31204  mean CG its     7.42  (   0.267 s/step)
+step 4500  t=  2250.000  R=  2.31270  mean CG its     7.45  (   0.254 s/step)
+step 5000  t=  2500.000  R=  2.28423  mean CG its     7.44  (   0.243 s/step)
+step 5500  t=  2750.000  R=  2.31772  mean CG its     7.40  (   0.249 s/step)
+step 6000  t=  3000.000  R=  2.30598  mean CG its     7.43  (   0.256 s/step)
+BOMD done: 6001 steps, t_end=  3000.000  R_end=  2.30598  v_end= -1.7176E-04
+CG iterations: mean     7.43  max 33  max squared residual  5.000E-11  unconverged steps 0
+field-free energy drift max|E_tot-E_tot(0)| =   5.9682E-09
+wall time     1537.5 s

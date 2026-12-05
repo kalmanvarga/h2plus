@@ -1,0 +1,7 @@
+records: 301   t = 0.00 .. 1500.00 a.u.
+norm in box: final 0.994455   (t=0: 1.000000)
+ionization (electron edge mask, cumulative): 0.003150
+dissociation flux absorbed at large R (cumulative): 0.002394   still beyond R_d in box: 0.001314
+bound-state populations at the end (stationary 4D states): P0=0.744268  P1=0.199244  P2=0.039025  P3=0.007917   sum=0.990454
+<R>: t=0 3.02005   max 3.38709   final 2.99123;  sigma_R: t=0 0.29454  max 0.42521
+total probability accounted for: 1.00000000 (should be 1 up to propagation error)

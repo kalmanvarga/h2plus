@@ -1,0 +1,66 @@
+host ac034  Wed Sep 30 14:38:26 CDT 2026  mode=ehrenfest
+H2+ fixed-axis simulation (BO + validation + dynamics)
+mode = ehrenfest
+OpenMP max threads = 16
+soften nuclear repulsion = F
+grid: 101 x 101 x 121  half-box    5.000    5.000    6.000  soft-core  0.16000
+grid spacing dx dy dz =   0.10000  0.10000  0.10000
+BO 1/19 R=  1.7000 U= -5.1814745E-01
+BO 2/19 R=  1.7500 U= -5.2240966E-01
+BO 3/19 R=  1.8000 U= -5.2604794E-01
+BO 4/19 R=  1.8500 U= -5.2912956E-01
+BO 5/19 R=  1.9000 U= -5.3171513E-01
+BO 6/19 R=  1.9500 U= -5.3385844E-01
+BO 7/19 R=  2.0000 U= -5.3560596E-01
+BO 8/19 R=  2.0500 U= -5.3699876E-01
+BO 9/19 R=  2.1000 U= -5.3807459E-01
+BO 10/19 R=  2.1500 U= -5.3886726E-01
+BO 11/19 R=  2.2000 U= -5.3940588E-01
+BO 12/19 R=  2.2500 U= -5.3971633E-01
+BO 13/19 R=  2.3000 U= -5.3982291E-01
+BO 14/19 R=  2.3500 U= -5.3974756E-01
+BO 15/19 R=  2.4000 U= -5.3950898E-01
+BO 16/19 R=  2.4500 U= -5.3912389E-01
+BO 17/19 R=  2.5000 U= -5.3860833E-01
+BO 18/19 R=  2.5500 U= -5.3797694E-01
+BO 19/19 R=  2.6000 U= -5.3724196E-01
+R_eq (this grid) =     2.303078   BO harmonic omega =   1946.663 cm^-1
+start: R0=   2.32308  E0= -5.3981E-01
+steps 60000  dt= 5.000E-02  ckpt every 2000  krylov 8
+checkpoint step 2000  t=   100.000  R=  2.31599  norm= 1.0000  (   0.280 s/step)
+checkpoint step 4000  t=   200.000  R=  2.29985  norm= 1.0000  (   0.281 s/step)
+checkpoint step 6000  t=   300.000  R=  2.28643  norm= 1.0000  (   0.279 s/step)
+checkpoint step 8000  t=   400.000  R=  2.28573  norm= 1.0000  (   0.282 s/step)
+checkpoint step 10000  t=   500.000  R=  2.29820  norm= 1.0000  (   0.280 s/step)
+checkpoint step 12000  t=   600.000  R=  2.31444  norm= 1.0000  (   0.281 s/step)
+checkpoint step 14000  t=   700.000  R=  2.32259  norm= 1.0000  (   0.268 s/step)
+checkpoint step 16000  t=   800.000  R=  2.31687  norm= 1.0000  (   0.260 s/step)
+checkpoint step 18000  t=   900.000  R=  2.30145  norm= 1.0000  (   0.273 s/step)
+checkpoint step 20000  t=  1000.000  R=  2.28757  norm= 1.0000  (   0.279 s/step)
+checkpoint step 22000  t=  1100.000  R=  2.28555  norm= 1.0000  (   0.279 s/step)
+checkpoint step 24000  t=  1200.000  R=  2.29685  norm= 1.0000  (   0.278 s/step)
+checkpoint step 26000  t=  1300.000  R=  2.31293  norm= 1.0000  (   0.278 s/step)
+checkpoint step 28000  t=  1400.000  R=  2.32200  norm= 1.0000  (   0.281 s/step)
+checkpoint step 30000  t=  1500.000  R=  2.31762  norm= 1.0000  (   0.278 s/step)
+checkpoint step 32000  t=  1600.000  R=  2.30298  norm= 1.0000  (   0.279 s/step)
+checkpoint step 34000  t=  1700.000  R=  2.28876  norm= 1.0000  (   0.280 s/step)
+checkpoint step 36000  t=  1800.000  R=  2.28550  norm= 1.0000  (   0.282 s/step)
+checkpoint step 38000  t=  1900.000  R=  2.29560  norm= 1.0000  (   0.266 s/step)
+checkpoint step 40000  t=  2000.000  R=  2.31142  norm= 1.0000  (   0.271 s/step)
+checkpoint step 42000  t=  2100.000  R=  2.32132  norm= 1.0000  (   0.263 s/step)
+checkpoint step 44000  t=  2200.000  R=  2.31825  norm= 1.0000  (   0.263 s/step)
+checkpoint step 46000  t=  2300.000  R=  2.30445  norm= 1.0000  (   0.262 s/step)
+checkpoint step 48000  t=  2400.000  R=  2.28999  norm= 1.0000  (   0.263 s/step)
+checkpoint step 50000  t=  2500.000  R=  2.28557  norm= 1.0000  (   0.263 s/step)
+checkpoint step 52000  t=  2600.000  R=  2.29446  norm= 1.0000  (   0.262 s/step)
+checkpoint step 54000  t=  2700.000  R=  2.30992  norm= 1.0000  (   0.264 s/step)
+checkpoint step 56000  t=  2800.000  R=  2.32055  norm= 1.0000  (   0.273 s/step)
+checkpoint step 58000  t=  2900.000  R=  2.31875  norm= 1.0000  (   0.269 s/step)
+checkpoint step 60000  t=  3000.000  R=  2.30586  norm= 1.0000  (   0.270 s/step)
+exit 0  Wed Sep 30 19:12:23 CDT 2026
+steps merged: 60000   t = 0.000 .. 2999.950 a.u.   missing steps: 0
+R: min 2.284175  max 2.323078  mean 2.304247
+norm: final 1.000000  min 1.000000
+energy drift (field-free total energy): max|drift| 6.897e-13 a.u.
+extrema: 4 maxima / 4 minima -> period 709.1060 a.u. omega = 0.00886071 a.u. = 1944.702 cm^-1
+FFT peak (Hann, x16 zero pad): omega = 0.00886137 a.u. = 1944.845 cm^-1   (resolution 2pi/T = 459.7 cm^-1; only this many periods: 4.23)

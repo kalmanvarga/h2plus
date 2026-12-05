@@ -1,0 +1,4 @@
+BOMD done: 6001 steps, t_end=  3000.000  R_end=  2.30598  v_end= -1.7176E-04
+CG iterations: mean     7.43  max 33  max squared residual  5.000E-11  unconverged steps 0
+field-free energy drift max|E_tot-E_tot(0)| =   5.9682E-09
+wall time     1537.5 s

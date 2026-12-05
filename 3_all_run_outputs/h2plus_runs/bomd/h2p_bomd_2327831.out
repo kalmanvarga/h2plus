@@ -1,0 +1,23 @@
+== ff016
+== ff032
+BOMD done: 6001 steps, t_end=  3000.000  R_end=  2.71459  v_end= -9.0264E-05
+CG iterations: mean     6.74  max 400  max squared residual  4.515E-12  unconverged steps 32
+field-free energy drift max|E_tot-E_tot(0)| =   2.5340E-09
+wall time      457.9 s
+== ff040
+BOMD done: 12001 steps, t_end=  6000.000  R_end=  2.95701  v_end= -8.7684E-05
+CG iterations: mean     3.42  max 17  max squared residual  2.000E-12  unconverged steps 0
+field-free energy drift max|E_tot-E_tot(0)| =   1.0510E-09
+wall time      262.9 s
+== las040
+BOMD done: 3001 steps, t_end=  1500.000  R_end=  3.07528  v_end=  2.5886E-03
+CG iterations: mean    20.75  max 55  max squared residual  2.000E-12  unconverged steps 0
+wall time      918.2 s
+== las032
+BOMD done: 3001 steps, t_end=  1500.000  R_end=  3.01556  v_end=  1.1475E-03
+CG iterations: mean    24.94  max 400  max squared residual  3.693E-12  unconverged steps 4
+wall time     2243.1 s
+== las040_dt025
+BOMD done: 6001 steps, t_end=  1500.000  R_end=  3.07528  v_end=  2.5886E-03
+CG iterations: mean    14.92  max 86  max squared residual  2.000E-12  unconverged steps 0
+wall time     1345.1 s

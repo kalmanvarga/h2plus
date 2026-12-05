@@ -1,0 +1,11 @@
+H2+ fixed-axis simulation (BO + validation + dynamics)
+mode = fourd-td
+OpenMP max threads = 16
+soften nuclear repulsion = F
+grid: 33 x 33 x 49  half-box    4.000    4.000    6.000  soft-core  0.30000
+grid spacing dx dy dz =   0.25000  0.25000  0.25000
+stationary 4D states read from fourd_states.bin
+4D TD: R points 23  unknowns 1120581  steps 600  dt= 1.00E-01  krylov 8
+laser E0=  0.0800 omega= 0.15000 cycles=  3.00 start t=    0.00  (sin^2 envelope)
+checkpoint step 600  t=    60.000  norm= 0.70119  lossE= 0.29881  lossR= 0.00000  (   0.079 s/step)
+checkpoint step 601  t=    60.100  norm= 0.70119  lossE= 0.29881  lossR= 0.00000  (   0.146 s/step)

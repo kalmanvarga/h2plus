@@ -1,0 +1,19 @@
+H2+ fixed-axis simulation (BO + validation + dynamics)
+mode = bomd-laser
+OpenMP max threads = 4
+soften nuclear repulsion = F
+grid: 81 x 81 x 81  half-box   10.000   10.000   10.000  soft-core  0.40000
+grid spacing dx dy dz =   0.25000  0.25000  0.25000
+R_eq (this grid) =   2.94444978   BO harmonic omega =      0.000 cm^-1
+BOMD steps 3001  dt= 5.000E-01  CG tol= 2.000E-12  CG cap 400  extrapolate 1
+laser: E0=  0.0500 omega= 0.05700 cycles=  6.00  (sin^2 envelope)
+start: R0=  2.75156216  F=  8.6360E-03  CG its 123  resid  1.659E-12
+step 500  t=   250.000  R=  2.91425  mean CG its    18.60  (   0.326 s/step)
+step 1000  t=   500.000  R=  3.40134  mean CG its    33.18  (   0.563 s/step)
+step 1500  t=   750.000  R=  3.76117  mean CG its    36.22  (   0.609 s/step)
+step 2000  t=  1000.000  R=  3.17901  mean CG its    29.80  (   0.503 s/step)
+step 2500  t=  1250.000  R=  2.39397  mean CG its    25.95  (   0.439 s/step)
+step 3000  t=  1500.000  R=  3.14705  mean CG its    23.43  (   0.397 s/step)
+BOMD done: 3001 steps, t_end=  1500.000  R_end=  3.14705  v_end=  4.0151E-03
+CG iterations: mean    23.43  max 62  max squared residual  2.000E-12  unconverged steps 0
+wall time     1189.9 s
