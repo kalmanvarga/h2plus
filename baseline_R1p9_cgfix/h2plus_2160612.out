@@ -1,0 +1,47 @@
+H2+ fixed-axis simulation (BO + validation + dynamics)
+mode = baseline
+OpenMP max threads = 64
+soften nuclear repulsion = F
+WARNING: GS not converged at R=  0.8000 residual= 1.998E-10
+BO 1/161 R=  0.8000 U= -2.3789934E-01
+WARNING: GS not converged at R=  0.8450 residual= 1.695E-10
+WARNING: GS not converged at R=  0.8900 residual= 4.601E-11
+WARNING: GS not converged at R=  0.9350 residual= 5.843E-11
+WARNING: GS not converged at R=  0.9800 residual= 1.951E-10
+WARNING: GS not converged at R=  1.0250 residual= 1.760E-10
+WARNING: GS not converged at R=  1.0700 residual= 9.634E-10
+WARNING: GS not converged at R=  1.1150 residual= 2.706E-10
+BO 8/161 R=  1.1150 U= -4.5411643E-01
+WARNING: GS not converged at R=  1.1600 residual= 1.542E-10
+WARNING: GS not converged at R=  1.2050 residual= 4.067E-11
+WARNING: GS not converged at R=  1.2500 residual= 3.444E-10
+WARNING: GS not converged at R=  1.2950 residual= 2.990E-10
+WARNING: GS not converged at R=  1.3400 residual= 1.012E-10
+WARNING: GS not converged at R=  1.3850 residual= 2.335E-10
+WARNING: GS not converged at R=  1.4300 residual= 1.424E-10
+WARNING: GS not converged at R=  1.4750 residual= 9.144E-11
+BO 16/161 R=  1.4750 U= -5.4387470E-01
+WARNING: GS not converged at R=  1.5200 residual= 3.732E-10
+WARNING: GS not converged at R=  1.5650 residual= 2.666E-10
+WARNING: GS not converged at R=  1.6100 residual= 1.504E-10
+WARNING: GS not converged at R=  1.6550 residual= 2.611E-10
+WARNING: GS not converged at R=  1.7000 residual= 1.018E-10
+WARNING: GS not converged at R=  1.7450 residual= 4.657E-11
+WARNING: GS not converged at R=  1.7900 residual= 6.727E-10
+WARNING: GS not converged at R=  1.8350 residual= 1.070E-10
+BO 24/161 R=  1.8350 U= -5.7239428E-01
+WARNING: GS not converged at R=  1.8800 residual= 5.172E-11
+WARNING: GS not converged at R=  1.9250 residual= 2.996E-11
+WARNING: GS not converged at R=  1.9700 residual= 3.878E-10
+WARNING: GS not converged at R=  2.0150 residual= 6.331E-11
+WARNING: GS not converged at R=  2.0600 residual= 9.170E-11
+WARNING: GS not converged at R=  2.1050 residual= 1.433E-10
+WARNING: GS not converged at R=  2.1500 residual= 9.860E-11
+WARNING: GS not converged at R=  2.1950 residual= 6.964E-11
+BO 32/161 R=  2.1950 U= -5.7660775E-01
+WARNING: GS not converged at R=  2.2400 residual= 1.393E-10
+WARNING: GS not converged at R=  2.2850 residual= 2.480E-10
+WARNING: GS not converged at R=  2.3300 residual= 1.964E-10
+WARNING: GS not converged at R=  2.3750 residual= 4.145E-10
+WARNING: GS not converged at R=  2.4200 residual= 1.839E-10
+WARNING: GS not converged at R=  2.4650 residual= 1.017E-10
