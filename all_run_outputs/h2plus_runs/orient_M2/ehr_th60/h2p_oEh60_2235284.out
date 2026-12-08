@@ -1,0 +1,59 @@
+host ac088  Tue Oct 20 13:24:32 CDT 2026  mode=ehrenfest-laser
+H2+ fixed-axis simulation (BO + validation + dynamics)
+mode = ehrenfest-laser
+OpenMP max threads = 16
+soften nuclear repulsion = F
+grid: 81 x 81 x 81  half-box   10.000   10.000   10.000  soft-core  0.40000
+grid spacing dx dy dz =   0.25000  0.25000  0.25000
+laser polarization at theta=  60.000 deg to the bond axis (field along x sin(th)+z cos(th))
+BO 1/25 R=  1.8000 U= -3.9012132E-01
+BO 2/25 R=  1.9000 U= -4.0279348E-01
+BO 3/25 R=  2.0000 U= -4.1301137E-01
+BO 4/25 R=  2.1000 U= -4.2120101E-01
+BO 5/25 R=  2.2000 U= -4.2770888E-01
+BO 6/25 R=  2.3000 U= -4.3281848E-01
+BO 7/25 R=  2.4000 U= -4.3676101E-01
+BO 8/25 R=  2.5000 U= -4.3972526E-01
+BO 9/25 R=  2.6000 U= -4.4186782E-01
+BO 10/25 R=  2.7000 U= -4.4332100E-01
+BO 11/25 R=  2.8000 U= -4.4419669E-01
+BO 12/25 R=  2.9000 U= -4.4458790E-01
+BO 13/25 R=  3.0000 U= -4.4457159E-01
+BO 14/25 R=  3.1000 U= -4.4421301E-01
+BO 15/25 R=  3.2000 U= -4.4356910E-01
+BO 16/25 R=  3.3000 U= -4.4268926E-01
+BO 17/25 R=  3.4000 U= -4.4161477E-01
+BO 18/25 R=  3.5000 U= -4.4037960E-01
+BO 19/25 R=  3.6000 U= -4.3901297E-01
+BO 20/25 R=  3.7000 U= -4.3754138E-01
+BO 21/25 R=  3.8000 U= -4.3598835E-01
+BO 22/25 R=  3.9000 U= -4.3437333E-01
+BO 23/25 R=  4.0000 U= -4.3271182E-01
+BO 24/25 R=  4.1000 U= -4.3101731E-01
+BO 25/25 R=  4.2000 U= -4.2930268E-01
+R_eq (this grid) =     2.944450   BO harmonic omega =   1402.022 cm^-1
+start: R0=   2.94445  E0= -4.4463E-01
+steps 30000  dt= 5.000E-02  ckpt every 2000  krylov 8
+laser: E0=  0.0500 omega= 0.05700 cycles=  6.00  (sin^2 envelope)
+checkpoint step 2000  t=   100.000  R=  2.94455  norm= 1.0000  (   0.098 s/step)
+checkpoint step 4000  t=   200.000  R=  2.94490  norm= 0.9999  (   0.097 s/step)
+checkpoint step 6000  t=   300.000  R=  2.94880  norm= 0.9999  (   0.092 s/step)
+checkpoint step 8000  t=   400.000  R=  2.97161  norm= 0.9997  (   0.099 s/step)
+checkpoint step 10000  t=   500.000  R=  3.02463  norm= 0.9994  (   0.106 s/step)
+checkpoint step 12000  t=   600.000  R=  3.08528  norm= 0.9993  (   0.100 s/step)
+checkpoint step 14000  t=   700.000  R=  3.11055  norm= 0.9993  (   0.096 s/step)
+checkpoint step 16000  t=   800.000  R=  3.08050  norm= 0.9992  (   0.097 s/step)
+checkpoint step 18000  t=   900.000  R=  3.00343  norm= 0.9992  (   0.099 s/step)
+checkpoint step 20000  t=  1000.000  R=  2.90568  norm= 0.9991  (   0.097 s/step)
+checkpoint step 22000  t=  1100.000  R=  2.82555  norm= 0.9991  (   0.100 s/step)
+checkpoint step 24000  t=  1200.000  R=  2.79884  norm= 0.9991  (   0.099 s/step)
+checkpoint step 26000  t=  1300.000  R=  2.83844  norm= 0.9991  (   0.095 s/step)
+checkpoint step 28000  t=  1400.000  R=  2.92549  norm= 0.9990  (   0.096 s/step)
+checkpoint step 30000  t=  1500.000  R=  3.02209  norm= 0.9990  (   0.096 s/step)
+exit 0  Tue Oct 20 14:13:39 CDT 2026
+steps merged: 30000   t = 0.000 .. 1499.950 a.u.   missing steps: 0
+R: min 2.798483  max 3.110585  mean 2.958920
+norm: final 0.998993  min 0.998993
+energy drift (field-free total energy): max|drift| 1.263e-02 a.u.
+laser: peak |E| = 0.05000  ionization (1-norm) = 0.0010
+final R = 3.0220  final v = 8.827e-04  ->  bound / vibrationally excited

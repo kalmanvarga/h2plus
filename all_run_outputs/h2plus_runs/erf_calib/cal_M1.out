@@ -1,0 +1,27 @@
+
+Inactive Modules:
+  1) UCX/1.14.0
+
+Due to MODULEPATH changes, the following have been reloaded:
+  1) numactl/2.0.16
+
+The following have been reloaded with a version change:
+  1) GCCcore/12.2.0 => GCCcore/12.3.0     3) zlib/1.2.12 => zlib/1.2.13
+  2) binutils/2.39 => binutils/2.40
+
+H2+ fixed-axis simulation (BO + validation + dynamics)
+mode = erf-calib
+OpenMP max threads = 16
+soften nuclear repulsion = F
+grid: 100 x 100 x 120  half-box    5.000    5.000    6.000  soft-core  0.08035
+grid spacing dx dy dz =   0.10101  0.10101  0.10084
+  rc/h        rc      E(0)+.5      E(h/4)+.5    E(h/2)+.5    spread
+ 0.050    0.00504   3.1979E-03   2.8875E-03   2.5646E-03   6.3324E-04
+ 0.250    0.02521   3.1979E-03   2.8878E-03   2.5656E-03   6.3231E-04
+ 0.500    0.05042   3.5409E-03   3.4033E-03   3.2654E-03   2.7549E-04
+ 0.750    0.07563   5.6754E-03   5.6659E-03   5.6565E-03   1.8869E-05
+ 1.000    0.10084   8.9262E-03   8.9260E-03   8.9259E-03   3.0275E-07
+ 1.250    0.12605   1.2772E-02   1.2772E-02   1.2773E-02   2.5848E-07
+ 1.500    0.15126   1.7066E-02   1.7066E-02   1.7066E-02   2.8508E-07
+ 2.000    0.20168   2.6606E-02   2.6606E-02   2.6606E-02   3.1466E-07
+ 3.000    0.30252   4.7631E-02   4.7631E-02   4.7631E-02   3.9006E-07

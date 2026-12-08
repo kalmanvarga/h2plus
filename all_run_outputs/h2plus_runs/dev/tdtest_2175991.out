@@ -1,0 +1,30 @@
+##### A: field-free TD of the 4D ground state (must stay stationary)
+BO stage done in        0.5 s
+4D solve done in        4.9 s total
+4D omega_01 =    1733.0931 cm^-1   BO omega_01 =    1734.1510 cm^-1
+4D E_0 - BO E_0 =   2.8040E-05 a.u.
+stationary 4D states written to fourd_states.bin
+n=    1 t=  0.00 norm=1.00000000 lossE=0.000000 lossR=0.000000 <R>=2.57576 sR=0.25047 Pd=9.14e-08 P0=1.00000000 P1=0.000000 P2=0.000000
+n=   41 t=  4.00 norm=0.80734924 lossE=0.192651 lossR=0.000000 <R>=2.57261 sR=0.25032 Pd=6.88e-08 P0=0.79317651 P1=0.000075 P2=0.000001
+n=   81 t=  8.00 norm=0.62670475 lossE=0.373295 lossR=0.000000 <R>=2.56782 sR=0.24987 Pd=4.72e-08 P0=0.61254038 P1=0.000289 P2=0.000005
+##### B: laser pulse (E0=0.05, w=0.2, 2 cycles)
+stationary 4D states read from fourd_states.bin
+n=    1 t=  0.00 norm=1.00000000 lossE=0.000000 lossR=0.000000 <R>=2.57576 sR=0.25047 Pd=9.14e-08 P0=1.00000000 P1=0.000000 P2=0.000000
+n=   41 t=  4.00 norm=0.80733943 lossE=0.192661 lossR=0.000000 <R>=2.57261 sR=0.25032 Pd=6.88e-08 P0=0.79316124 P1=0.000075 P2=0.000001
+n=   81 t=  8.00 norm=0.62670009 lossE=0.373300 lossR=0.000000 <R>=2.56782 sR=0.24987 Pd=4.72e-08 P0=0.61246663 P1=0.000289 P2=0.000005
+n=  121 t= 12.00 norm=0.48133215 lossE=0.518668 lossR=0.000000 <R>=2.56119 sR=0.24955 Pd=3.19e-08 P0=0.46838451 P1=0.000602 P2=0.000012
+n=  161 t= 16.00 norm=0.37041496 lossE=0.629585 lossR=0.000000 <R>=2.55733 sR=0.24913 Pd=2.24e-08 P0=0.35060138 P1=0.000814 P2=0.000018
+n=  201 t= 20.00 norm=0.28598900 lossE=0.714011 lossR=0.000000 <R>=2.55020 sR=0.24914 Pd=1.56e-08 P0=0.24932784 P1=0.001257 P2=0.000038
+n=  241 t= 24.00 norm=0.21937091 lossE=0.780629 lossR=0.000000 <R>=2.55137 sR=0.24801 Pd=1.04e-08 P0=0.17962683 P1=0.001250 P2=0.000028
+n=  281 t= 28.00 norm=0.16830968 lossE=0.831690 lossR=0.000000 <R>=2.55061 sR=0.24755 Pd=7.22e-09 P0=0.11560262 P1=0.001649 P2=0.000085
+##### C: restart reproducibility (forced walltime stops)
+STOPPED_FOR_WALLTIME: checkpoint written, resubmit to continue
+STOPPED_FOR_WALLTIME: checkpoint written, resubmit to continue
+checkpoint step 301  t=    30.100  norm= 0.14754  lossE= 0.85246  lossR= 0.00000  (   0.021 s/step)
+fourd_td_101.dat fourd_td_151.dat fourd_td_1.dat fourd_td_201.dat fourd_td_214.dat fourd_td_251.dat fourd_td_2.dat fourd_td_301.dat fourd_td_51.dat 
+RESTART vs UNINTERRUPTED: identical (31 rows)
+##### D: convergence to t=30 (final-state observables)
+dt=0.1 m=8: norm=0.1475356488 <R>=2.55765784 sR=0.24681789 P0=0.08713854 P1=0.00215693 P2=0.00011185
+dt=0.05 m=8: norm=0.0949381710 <R>=2.53296095 sR=0.24837576 P0=0.08128199 P1=0.00143344 P2=0.00004161
+dt=0.1 m=12: norm=0.1869104064 <R>=2.54346483 sR=0.24877936 P0=0.16115993 P1=0.00175314 P2=0.00004365
+dt=0.05 m=12: norm=0.0949395652 <R>=2.53296480 sR=0.24837645 P0=0.08128025 P1=0.00143347 P2=0.00004162

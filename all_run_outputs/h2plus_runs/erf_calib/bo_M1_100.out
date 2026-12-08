@@ -1,0 +1,40 @@
+H2+ fixed-axis simulation (BO + validation + dynamics)
+mode = baseline
+OpenMP max threads = 16
+soften nuclear repulsion = F
+electron-nucleus potential: erf(r/rc)/r, rc =   0.100800
+grid: 100 x 100 x 120  half-box    5.000    5.000    6.000  soft-core  0.08035
+grid spacing dx dy dz =   0.10101  0.10101  0.10084
+BO 1/161 R=  0.8000 U= -2.7631426E-01
+BO 8/161 R=  1.1150 U= -4.8226481E-01
+BO 16/161 R=  1.4750 U= -5.6507825E-01
+BO 24/161 R=  1.8350 U= -5.8941160E-01
+BO 32/161 R=  2.1950 U= -5.9096988E-01
+BO 40/161 R=  2.5550 U= -5.8328834E-01
+BO 48/161 R=  2.9150 U= -5.7215091E-01
+BO 56/161 R=  3.2750 U= -5.6020594E-01
+BO 64/161 R=  3.6350 U= -5.4869724E-01
+BO 72/161 R=  3.9950 U= -5.3818689E-01
+BO 80/161 R=  4.3550 U= -5.2888170E-01
+BO 88/161 R=  4.7150 U= -5.2079044E-01
+BO 96/161 R=  5.0750 U= -5.1380386E-01
+BO 104/161 R=  5.4350 U= -5.0773697E-01
+BO 112/161 R=  5.7950 U= -5.0235147E-01
+BO 120/161 R=  6.1550 U= -4.9736710E-01
+BO 128/161 R=  6.5150 U= -4.9246502E-01
+BO 136/161 R=  6.8750 U= -4.8728295E-01
+BO 144/161 R=  7.2350 U= -4.8140092E-01
+BO 152/161 R=  7.5950 U= -4.7431803E-01
+BO 160/161 R=  7.9550 U= -4.6542199E-01
+BO 161/161 R=  8.0000 U= -4.6414643E-01
+Refined R_eq =     2.04332789
+U_min =  -5.9196166163E-01
+Harmonic frequency =      2267.4430 cm^-1
+BO omega_01 =      2134.3262 cm^-1
+Force check at R= 1.900  F_HF=  1.68830460E-02  ref GS converged=T
+Outputs include:
+  bo_curve.dat
+  bo_vibrational_levels.dat
+  bo_vibrational_wavefunctions.dat
+  force_step_convergence_R1.900.dat, bo_minimum_fit.dat
+Additional mode-dependent outputs are documented in README_h2plus_update.txt

@@ -1,0 +1,6 @@
+steps merged: 30000   t = 0.000 .. 1499.950 a.u.   missing steps: 0
+R: min 2.166515  max 3.691190  mean 2.950968
+norm: final 0.998016  min 0.998016
+energy drift (field-free total energy): max|drift| 3.061e-02 a.u.
+laser: peak |E| = 0.05000  ionization (1-norm) = 0.0020
+final R = 3.3326  final v = 3.667e-03  ->  bound / vibrationally excited

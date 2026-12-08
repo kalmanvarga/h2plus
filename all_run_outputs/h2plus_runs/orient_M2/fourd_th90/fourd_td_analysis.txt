@@ -1,0 +1,9 @@
+records: 301   t = 0.00 .. 1500.00 a.u.
+norm in box: final 0.998758   (t=0: 1.000000)
+ionization (electron edge mask, cumulative): 0.001241
+dissociation flux absorbed at large R (cumulative): 0.000001   still beyond R_d in box: 0.000000
+bound-state populations at the end (stationary 4D states): P0=0.990173  P1=0.008519  P2=0.000065  P3=0.000001   sum=0.998757
+<R>: t=0 3.02005   max 3.07521   final 3.02589;  sigma_R: t=0 0.29454  max 0.30503
+total probability accounted for: 1.00000000 (should be 1 up to propagation error)
+vs Ehrenfest (/scratch/user/u.hc302684/h2plus_runs/orient_M2/ehr_th90/ehrenfest_trajectory.dat): max |<R>_4D - R_EC| = 0.08417
+  Ehrenfest stays within one sigma_R of <R>_4D for the whole run

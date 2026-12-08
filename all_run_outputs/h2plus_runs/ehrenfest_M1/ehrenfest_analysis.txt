@@ -1,0 +1,6 @@
+steps merged: 60000   t = 0.000 .. 2999.950 a.u.   missing steps: 0
+R: min 2.284175  max 2.323078  mean 2.304247
+norm: final 1.000000  min 1.000000
+energy drift (field-free total energy): max|drift| 6.897e-13 a.u.
+extrema: 4 maxima / 4 minima -> period 709.1060 a.u. omega = 0.00886071 a.u. = 1944.702 cm^-1
+FFT peak (Hann, x16 zero pad): omega = 0.00886137 a.u. = 1944.845 cm^-1   (resolution 2pi/T = 459.7 cm^-1; only this many periods: 4.23)

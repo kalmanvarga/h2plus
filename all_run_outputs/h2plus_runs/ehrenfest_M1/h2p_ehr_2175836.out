@@ -1,0 +1,9 @@
+host ac047  Wed Sep 30 19:47:41 CDT 2026  mode=ehrenfest
+H2+ fixed-axis simulation (BO + validation + dynamics)
+mode = ehrenfest
+OpenMP max threads = 16
+soften nuclear repulsion = F
+grid: 101 x 101 x 121  half-box    5.000    5.000    6.000  soft-core  0.16000
+grid spacing dx dy dz =   0.10000  0.10000  0.10000
+ehrenfest.done exists: run already complete, nothing to do
+exit 0  Wed Sep 30 19:47:42 CDT 2026

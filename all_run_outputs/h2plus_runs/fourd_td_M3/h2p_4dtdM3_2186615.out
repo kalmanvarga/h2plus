@@ -1,0 +1,9 @@
+host ac107  Mon Oct  5 17:34:02 CDT 2026  mode=fourd-td
+H2+ fixed-axis simulation (BO + validation + dynamics)
+mode = fourd-td
+OpenMP max threads = 32
+soften nuclear repulsion = F
+grid: 101 x 101 x 101  half-box   10.000   10.000   10.000  soft-core  0.32000
+grid spacing dx dy dz =   0.20000  0.20000  0.20000
+fourd_td.done exists: run already complete, nothing to do
+exit 0  Mon Oct  5 17:34:02 CDT 2026

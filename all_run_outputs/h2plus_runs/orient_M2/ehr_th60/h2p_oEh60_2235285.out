@@ -1,0 +1,10 @@
+host ac088  Tue Oct 20 17:37:12 CDT 2026  mode=ehrenfest-laser
+H2+ fixed-axis simulation (BO + validation + dynamics)
+mode = ehrenfest-laser
+OpenMP max threads = 16
+soften nuclear repulsion = F
+grid: 81 x 81 x 81  half-box   10.000   10.000   10.000  soft-core  0.40000
+grid spacing dx dy dz =   0.25000  0.25000  0.25000
+laser polarization at theta=  60.000 deg to the bond axis (field along x sin(th)+z cos(th))
+ehrenfest.done exists: run already complete, nothing to do
+exit 0  Tue Oct 20 17:37:12 CDT 2026

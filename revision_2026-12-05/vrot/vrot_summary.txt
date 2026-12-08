@@ -1,0 +1,39 @@
+V_rot(R) = <L_x^2+L_y^2>_R/(2 mu R^2) (electron-rotation term omitted by the fixed axis, J = 0) and DBOC = <d_R phi|d_R phi>/(2 mu)
+electronic states: scripts/vrot_electronic.py (cylindrical m = 0 grid, two h, Richardson); levels on the R grids of make_figures.py
+
+a=0.40: E_el check vs the paper's U_BO - 1/R on R 2.0..9.6: max |diff| 2.67e-04 hartree (paper grid h vs converged 2D); Richardson change in <Lperp^2> max 8.1e-03, in DBOC max 3.6e-03 (relative)
+a=0.40: at R=10.4: V_rot 10.59 cm^-1, DBOC 5.99 cm^-1, ratio 1.768 (separated atoms: ratio 2; Coulomb limits V_rot 1/(12 mu) = 19.92, DBOC 1/(24 mu) = 9.96)
+a=0.40: chi_0..3 weight outside the computed V_rot range 0.8..10.4: 0.0e+00
+a=0.40: at R_e=2.945: V_rot 3.67 cm^-1, dV_rot/dR 1.26 cm^-1/bohr, DBOC 6.00 cm^-1; shift of R_e -dV/dR/U'' = -1.51e-04 bohr
+a=0.40: +V_rot      level shifts v=0..3 3.769 3.965 4.173 4.395 cm^-1 (first order 3.769 3.965 4.173 4.395); d(omega01) +0.196, d(omega12) +0.208 cm^-1 of omega01 1334.62
+a=0.40: +DBOC       level shifts v=0..3 6.006 6.030 6.063 6.102 cm^-1 (first order 6.006 6.030 6.063 6.102); d(omega01) +0.024, d(omega12) +0.032 cm^-1 of omega01 1334.62
+a=0.40: +DBOC+V_rot level shifts v=0..3 9.775 9.996 10.236 10.497 cm^-1 (first order 9.775 9.996 10.236 10.497); d(omega01) +0.221, d(omega12) +0.240 cm^-1 of omega01 1334.62
+a=0.40: on the 4D grid (dR=0.150): 4D-BO 5.752 5.312 4.927 4.592 cm^-1; DBOC alone 6.006 6.029 6.059 6.094 ; remainder (2nd-order nonadiabatic) -0.254 -0.717 -1.132 -1.502
+
+a=0.32: E_el check vs the paper's U_BO - 1/R on R 2.0..9.6: max |diff| 2.28e-04 hartree (paper grid h vs converged 2D); Richardson change in <Lperp^2> max 8.2e-03, in DBOC max 4.4e-03 (relative)
+a=0.32: at R=10.4: V_rot 11.94 cm^-1, DBOC 6.57 cm^-1, ratio 1.817 (separated atoms: ratio 2; Coulomb limits V_rot 1/(12 mu) = 19.92, DBOC 1/(24 mu) = 9.96)
+a=0.32: chi_0..3 weight outside the computed V_rot range 0.8..10.4: 0.0e+00
+a=0.32: at R_e=2.730: V_rot 4.25 cm^-1, dV_rot/dR 1.46 cm^-1/bohr, DBOC 6.85 cm^-1; shift of R_e -dV/dR/U'' = -1.43e-04 bohr
+a=0.32: +V_rot      level shifts v=0..3 4.357 4.578 4.818 5.080 cm^-1 (first order 4.357 4.578 4.818 5.081); d(omega01) +0.221, d(omega12) +0.240 cm^-1 of omega01 1478.03
+a=0.32: +DBOC       level shifts v=0..3 6.846 6.854 6.872 6.898 cm^-1 (first order 6.846 6.854 6.872 6.898); d(omega01) +0.008, d(omega12) +0.017 cm^-1 of omega01 1478.03
+a=0.32: +DBOC+V_rot level shifts v=0..3 11.203 11.432 11.689 11.979 cm^-1 (first order 11.203 11.432 11.690 11.979); d(omega01) +0.229, d(omega12) +0.257 cm^-1 of omega01 1478.03
+a=0.32: on the 4D grid (dR=0.150): 4D-BO 6.534 5.975 5.484 5.054 cm^-1; DBOC alone 6.846 6.854 6.870 6.893 ; remainder (2nd-order nonadiabatic) -0.312 -0.880 -1.386 -1.838
+
+a=0.16: E_el check vs the paper's U_BO - 1/R on R 1.6..3.2: max |diff| 4.92e-04 hartree (paper grid h vs converged 2D); Richardson change in <Lperp^2> max 2.4e-03, in DBOC max 1.8e-03 (relative)
+a=0.16: at R=8.0: V_rot 14.73 cm^-1, DBOC 8.66 cm^-1, ratio 1.700 (separated atoms: ratio 2; Coulomb limits V_rot 1/(12 mu) = 19.92, DBOC 1/(24 mu) = 9.96)
+a=0.16: chi_0..3 weight outside the computed V_rot range 0.8..8.0: 0.0e+00
+a=0.16: at R_e=2.305: V_rot 6.01 cm^-1, dV_rot/dR 1.95 cm^-1/bohr, DBOC 9.28 cm^-1; shift of R_e -dV/dR/U'' = -1.22e-04 bohr
+a=0.16: +V_rot      level shifts v=0..3 6.132 6.370 6.493 6.434 cm^-1 (first order 6.132 6.370 6.493 6.434); d(omega01) +0.238, d(omega12) +0.122 cm^-1 of omega01 1856.39
+a=0.16: +DBOC       level shifts v=0..3 9.254 9.210 9.207 9.250 cm^-1 (first order 9.254 9.210 9.207 9.250); d(omega01) -0.044, d(omega12) -0.003 cm^-1 of omega01 1856.39
+a=0.16: +DBOC+V_rot level shifts v=0..3 15.387 15.580 15.700 15.684 cm^-1 (first order 15.387 15.580 15.700 15.684); d(omega01) +0.194, d(omega12) +0.119 cm^-1 of omega01 1856.39
+a=0.16: on the 4D grid (dR=0.040): 4D-BO 9.072 8.800 8.530 8.211 cm^-1; DBOC alone 9.254 9.209 9.200 9.238 ; remainder (2nd-order nonadiabatic) -0.183 -0.409 -0.670 -1.027
+
+Coulomb: E_el check vs the paper's U_BO - 1/R on R 1.0..7.4: max |diff| 2.57e-04 hartree (paper grid h vs converged 2D); Richardson change in <Lperp^2> max 4.3e-03, in DBOC max 5.8e-03 (relative)
+Coulomb: at R=7.4: V_rot 18.64 cm^-1, DBOC 10.71 cm^-1, ratio 1.740 (separated atoms: ratio 2; Coulomb limits V_rot 1/(12 mu) = 19.92, DBOC 1/(24 mu) = 9.96)
+Coulomb: chi_0..3 weight outside the computed V_rot range 1.0..7.4: 2.7e-06
+Coulomb: at R_e=1.995: V_rot 8.57 cm^-1, dV_rot/dR 2.29 cm^-1/bohr, DBOC 12.33 cm^-1; shift of R_e -dV/dR/U'' = -9.88e-05 bohr
+Coulomb: +V_rot      level shifts v=0..3 8.721 9.015 9.324 9.650 cm^-1 (first order 8.721 9.015 9.324 9.651); d(omega01) +0.294, d(omega12) +0.309 cm^-1 of omega01 2191.96
+Coulomb: +DBOC       level shifts v=0..3 12.252 12.115 11.999 11.904 cm^-1 (first order 12.252 12.115 12.000 11.904); d(omega01) -0.137, d(omega12) -0.116 cm^-1 of omega01 2191.96
+Coulomb: +DBOC+V_rot level shifts v=0..3 20.973 21.130 21.324 21.554 cm^-1 (first order 20.973 21.130 21.324 21.554); d(omega01) +0.157, d(omega12) +0.193 cm^-1 of omega01 2191.96
+Coulomb: omega01 BO 2191.96; + electron reduced mass 2191.08; + DBOC + V_rot (full J=0 adiabatic) 2191.24; exact nonadiabatic 2191.1
+

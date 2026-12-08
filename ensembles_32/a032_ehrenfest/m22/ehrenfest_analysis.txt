@@ -1,0 +1,6 @@
+steps merged: 30000   t = 0.000 .. 1499.950 a.u.   missing steps: 0
+R: min 1.897032  max 15.560045  mean 7.597984
+norm: final 0.000015  min 0.000015
+energy drift (field-free total energy): max|drift| 3.955e-01 a.u.
+laser: peak |E| = 0.05000  ionization (1-norm) = 1.0000
+final R = 15.5600  final v = 1.283e-02  ->  dissociating (v>0 and R growing)

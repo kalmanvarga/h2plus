@@ -1,0 +1,14 @@
+H2+ fixed-axis simulation (BO + validation + dynamics)
+mode = ehrenfest-laser
+OpenMP max threads = 8
+soften nuclear repulsion = F
+grid: 81 x 81 x 81  half-box   10.000   10.000   10.000  soft-core  0.40000
+grid spacing dx dy dz =   0.25000  0.25000  0.25000
+R_eq (this grid) =     2.944450   BO harmonic omega =      0.000 cm^-1
+start: R0=   3.20572  E0= -4.4352E-01
+steps 1000  dt= 5.000E-02  ckpt every 250  krylov 8
+laser: E0=  0.0500 omega= 0.05700 cycles=  6.00  (sin^2 envelope)
+checkpoint step 250  t=    12.500  R=  3.19737  norm= 1.0000  (   0.175 s/step)
+checkpoint step 500  t=    25.000  R=  3.18773  norm= 1.0000  (   0.176 s/step)
+checkpoint step 750  t=    37.500  R=  3.17682  norm= 1.0000  (   0.176 s/step)
+checkpoint step 1000  t=    50.000  R=  3.16470  norm= 1.0000  (   0.181 s/step)

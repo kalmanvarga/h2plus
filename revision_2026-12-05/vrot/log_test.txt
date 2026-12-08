@@ -1,0 +1,3 @@
+/scratch/user/u.hc302684/h2p_rev/vrot/vrot_electronic.py:58: RuntimeWarning: divide by zero encountered in scalar divide
+  print(f"a={a} R={R:.3f} h={h} grid {nr}x{nz}: E_el {E:.10f} <Lperp^2> {l2:.8f} V_rot {l2 / (2 * MU * R * R):.6e} "
+a=0.0 R=0.000 h=0.05 grid 200x200: E_el -2.0153177668 <Lperp^2> 0.00000246 V_rot inf DBOC 7.911322e-31 (1.1 s)

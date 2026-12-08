@@ -1,0 +1,6 @@
+# Least-squares polynomial fit of U_BO(R) around the minimum
+# degree=4  npoints=15  window R=   1.74500   2.37500
+# rms fit residual (a.u.) =   1.844969E-06
+# method            R_eq(a.u.)            U_min(a.u.)           k=U''(a.u.)          omega_harm(cm^-1)
+poly_fit     2.0433278914619E+00  -5.9196166162923E-01   9.7990248673327E-02   2.2674429562939E+03
+3pt_parab    2.0442845004690E+00  -5.9195984612079E-01   9.3914623237388E-02   2.2197882611253E+03

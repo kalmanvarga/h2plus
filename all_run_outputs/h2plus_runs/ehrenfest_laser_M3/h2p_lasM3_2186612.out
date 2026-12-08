@@ -1,0 +1,9 @@
+host ac057  Sun Oct  4 21:03:39 CDT 2026  mode=ehrenfest-laser
+H2+ fixed-axis simulation (BO + validation + dynamics)
+mode = ehrenfest-laser
+OpenMP max threads = 16
+soften nuclear repulsion = F
+grid: 101 x 101 x 101  half-box   10.000   10.000   10.000  soft-core  0.32000
+grid spacing dx dy dz =   0.20000  0.20000  0.20000
+ehrenfest.done exists: run already complete, nothing to do
+exit 0  Sun Oct  4 21:03:39 CDT 2026

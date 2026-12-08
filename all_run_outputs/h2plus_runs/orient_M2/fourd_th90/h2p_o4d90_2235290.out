@@ -1,0 +1,10 @@
+host ac021  Wed Oct 21 08:19:47 CDT 2026  mode=fourd-td
+H2+ fixed-axis simulation (BO + validation + dynamics)
+mode = fourd-td
+OpenMP max threads = 16
+soften nuclear repulsion = F
+grid: 81 x 81 x 81  half-box   10.000   10.000   10.000  soft-core  0.40000
+grid spacing dx dy dz =   0.25000  0.25000  0.25000
+laser polarization at theta=  90.000 deg to the bond axis (field along x sin(th)+z cos(th))
+fourd_td.done exists: run already complete, nothing to do
+exit 0  Wed Oct 21 08:19:47 CDT 2026

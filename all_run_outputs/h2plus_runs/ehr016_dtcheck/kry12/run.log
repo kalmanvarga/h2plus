@@ -1,0 +1,10 @@
+H2+ fixed-axis simulation (BO + validation + dynamics)
+mode = ehrenfest
+OpenMP max threads = 12
+soften nuclear repulsion = F
+grid: 101 x 101 x 121  half-box    5.000    5.000    6.000  soft-core  0.16000
+grid spacing dx dy dz =   0.10000  0.10000  0.10000
+R_eq (this grid) =     2.303078   BO harmonic omega =      0.000 cm^-1
+start: R0=   2.32308  E0= -5.3981E-01
+steps 10000  dt= 5.000E-02  ckpt every 1000000  krylov 12
+checkpoint step 10000  t=   500.000  R=  2.29823  norm= 1.0000  (   0.326 s/step)

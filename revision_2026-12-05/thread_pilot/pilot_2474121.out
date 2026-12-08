@@ -1,0 +1,28 @@
+host ac004 Sat Dec  5 14:09:17 CST 2026 nproc=16 load=61.80 65.33 70.22
+m4 threads=4 n=81 box=10.0 steps=1000 wall=201.961205569 s
+R_eq (this grid) =     2.944450   BO harmonic omega =      0.000 cm^-1
+start: R0=   3.20572  E0= -4.4352E-01
+checkpoint step 250  t=    12.500  R=  3.19737  norm= 1.0000  (   0.197 s/step)
+checkpoint step 500  t=    25.000  R=  3.18773  norm= 1.0000  (   0.196 s/step)
+checkpoint step 750  t=    37.500  R=  3.17682  norm= 1.0000  (   0.197 s/step)
+checkpoint step 1000  t=    50.000  R=  3.16470  norm= 1.0000  (   0.211 s/step)
+m8 threads=8 n=81 box=10.0 steps=1000 wall=178.207245513 s
+R_eq (this grid) =     2.944450   BO harmonic omega =      0.000 cm^-1
+start: R0=   3.20572  E0= -4.4352E-01
+checkpoint step 250  t=    12.500  R=  3.19737  norm= 1.0000  (   0.175 s/step)
+checkpoint step 500  t=    25.000  R=  3.18773  norm= 1.0000  (   0.176 s/step)
+checkpoint step 750  t=    37.500  R=  3.17682  norm= 1.0000  (   0.176 s/step)
+checkpoint step 1000  t=    50.000  R=  3.16470  norm= 1.0000  (   0.181 s/step)
+m16 threads=16 n=81 box=10.0 steps=1000 wall=132.133293541 s
+R_eq (this grid) =     2.944450   BO harmonic omega =      0.000 cm^-1
+start: R0=   3.20572  E0= -4.4352E-01
+checkpoint step 250  t=    12.500  R=  3.19737  norm= 1.0000  (   0.121 s/step)
+checkpoint step 500  t=    25.000  R=  3.18773  norm= 1.0000  (   0.130 s/step)
+checkpoint step 750  t=    37.500  R=  3.17682  norm= 1.0000  (   0.142 s/step)
+checkpoint step 1000  t=    50.000  R=  3.16470  norm= 1.0000  (   0.131 s/step)
+b14t8 threads=8 n=113 box=14.0 steps=300 wall=138.957259519 s
+R_eq (this grid) =     2.944450   BO harmonic omega =      0.000 cm^-1
+start: R0=   2.94445  E0= -4.4463E-01
+checkpoint step 250  t=    12.500  R=  2.94445  norm= 1.0000  (   0.450 s/step)
+checkpoint step 300  t=    15.000  R=  2.94445  norm= 1.0000  (   0.459 s/step)
+end Sat Dec  5 14:20:08 CST 2026
